@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>图书管理 - 编辑图书</title>
+  <link rel="stylesheet" href="./styles/main.css">
+</head>
+<body>
+  <main class="wrap">
+    <section class="main">
+      <header class="head">
+        <div>
+          <h1>编辑图书</h1>
+          <p class="sub">先输图书 ID，再改内容</p>
+        </div>
+        <button id="logout-button" type="button">退出登录</button>
+      </header>
+
+      <nav class="nav">
+        <a href="./dashboard.html">首页</a>
+        <a href="./booklist.html">图书列表</a>
+        <a href="./bookadd.html">新增图书</a>
+        <a href="./bookedit.html">编辑图书</a>
+        <a href="./categorymanage.html">分类管理</a>
+      </nav>
+
+      <p id="bookedit-message" class="message"></p>
+
+      <section class="part">
+        <h2>加载图书</h2>
+        <form id="bookedit-load-form" class="toolbar">
+          <div class="field">
+            <label for="edit-book-id">图书 ID</label>
+            <input id="edit-book-id" name="bookId" type="text" placeholder="输入图书 ID 后加载">
+          </div>
+          <div class="actions">
+            <button id="bookedit-load-button" type="submit">加载</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="part">
+        <h2>编辑信息</h2>
+        <form id="bookedit-form">
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="edit-title">书名</label>
+              <input id="edit-title" name="title" type="text" required>
+            </div>
+            <div class="form-field">
+              <label for="edit-author">作者</label>
+              <input id="edit-author" name="author" type="text" required>
+            </div>
+            <div class="form-field">
+              <label for="edit-publisher">出版社</label>
+              <input id="edit-publisher" name="publisher" type="text">
+            </div>
+            <div class="form-field">
+              <label for="edit-isbn">ISBN</label>
+              <input id="edit-isbn" name="isbn" type="text">
+            </div>
+            <div class="form-field">
+              <label for="edit-category">分类</label>
+              <select id="edit-category" name="categoryId">
+                <option value="">请选择分类</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="edit-stock">库存</label>
+              <input id="edit-stock" name="stock" type="number" min="0" value="0">
+            </div>
+            <div class="form-field">
+              <label for="edit-status">状态</label>
+              <input id="edit-status" name="status" type="text" placeholder="比如：在库 / 下架">
+            </div>
+            <div class="form-field full-width">
+              <label for="edit-description">简介</label>
+              <textarea id="edit-description" name="description"></textarea>
+            </div>
+          </div>
+
+          <div class="actions">
+            <button id="bookedit-save-button" type="submit">保存修改</button>
+            <button id="bookedit-disable-button" type="button">下架图书</button>
+            <button id="bookedit-delete-button" class="danger-button" type="button">删除图书</button>
+          </div>
+        </form>
+      </section>
+    </section>
+  </main>
+
+  <script src="./scripts/config.js"></script>
+  <script src="./scripts/app.js"></script>
+  <script src="./scripts/auth.js"></script>
+  <script src="./scripts/bookedit.js"></script>
+</body>
+</html>

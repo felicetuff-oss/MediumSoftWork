@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>会员管理</title>
+  <link rel="stylesheet" href="./styles/main.css">
+</head>
+<body>
+  <main class="wrap">
+    <section class="main">
+      <header class="head">
+        <div>
+          <h1>会员管理</h1>
+          <p class="sub">这里处理会员信息</p>
+        </div>
+        <button id="logout-button" type="button">退出登录</button>
+      </header>
+
+      <nav class="nav">
+        <a href="./dashboard.html">首页</a>
+        <a href="./booklist.html">图书列表</a>
+        <a href="./bookadd.html">新增图书</a>
+        <a href="./bookedit.html">编辑图书</a>
+        <a href="./categorymanage.html">分类管理</a>
+        <a href="./readermanage.html">读者管理</a>
+        <a href="./borrowmanage.html">借阅管理</a>
+      </nav>
+
+      <p id="reader-message" class="message"></p>
+
+      <section class="part">
+        <h2>新增读者</h2>
+        <form id="reader-add-form" class="toolbar">
+          <div class="field">
+            <label for="new-reader-name">姓名</label>
+            <input id="new-reader-name" name="name" type="text" placeholder="输入读者姓名" required>
+          </div>
+          <div class="field">
+            <label for="new-reader-phone">联系电话</label>
+            <input id="new-reader-phone" name="phone" type="text" placeholder="输入联系电话" required>
+          </div>
+          <div class="actions">
+            <button type="submit">添加读者</button>
+          </div>
+        </form>
+      </section>
+
+      <section id="reader-edit-section" class="part" hidden>
+        <h2>修改读者</h2>
+        <p class="note">先点下面的“修改”，再来这里保存。</p>
+        <form id="reader-edit-form" class="toolbar">
+          <div class="field">
+            <label for="edit-reader-id">读者 ID</label>
+            <input id="edit-reader-id" name="id" type="text" readonly>
+          </div>
+          <div class="field">
+            <label for="edit-reader-name">姓名</label>
+            <input id="edit-reader-name" name="name" type="text" required>
+          </div>
+          <div class="field">
+            <label for="edit-reader-phone">联系电话</label>
+            <input id="edit-reader-phone" name="phone" type="text" required>
+          </div>
+          <div class="actions">
+            <button type="submit">保存修改</button>
+            <button id="cancel-reader-edit-button" type="button">取消</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="part">
+        <h2>读者列表查询</h2>
+        <form id="reader-search-form" class="toolbar">
+          <div class="field">
+            <label for="search-keyword">查询关键字</label>
+            <input id="search-keyword" name="keyword" type="text" placeholder="姓名 / 电话">
+          </div>
+          <div class="actions">
+            <button type="submit">查询</button>
+            <button id="reset-search-button" type="button">重置</button>
+          </div>
+        </form>
+
+        <div class="table-wrapper table-gap">
+          <table class="table">
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>姓名</th>
+                <th>联系电话</th>
+                <th>状态</th>
+                <th>操作</th>
+              </tr>
+            </thead>
+            <tbody id="reader-table-body">
+              <tr>
+                <td colspan="5" class="empty-cell">正在加载...</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <script src="./scripts/config.js"></script>
+  <script src="./scripts/app.js"></script>
+  <script src="./scripts/auth.js"></script>
+  <script src="./scripts/readermanage.js"></script>
+</body>
+</html>

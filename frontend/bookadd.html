@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>图书管理 - 新增图书</title>
+  <link rel="stylesheet" href="./styles/main.css">
+</head>
+<body>
+  <main class="wrap">
+    <section class="main">
+      <header class="head">
+        <div>
+          <h1>新增图书</h1>
+          <p class="sub">把图书信息填进来就行</p>
+        </div>
+        <button id="logout-button" type="button">退出登录</button>
+      </header>
+
+      <nav class="nav">
+        <a href="./dashboard.html">首页</a>
+        <a href="./booklist.html">图书列表</a>
+        <a href="./bookadd.html">新增图书</a>
+        <a href="./bookedit.html">编辑图书</a>
+        <a href="./categorymanage.html">分类管理</a>
+      </nav>
+
+      <p id="bookadd-message" class="message"></p>
+
+      <section class="part">
+        <h2>图书信息</h2>
+        <form id="bookadd-form">
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="book-title">书名</label>
+              <input id="book-title" name="title" type="text" required>
+            </div>
+            <div class="form-field">
+              <label for="book-author">作者</label>
+              <input id="book-author" name="author" type="text" required>
+            </div>
+            <div class="form-field">
+              <label for="book-publisher">出版社</label>
+              <input id="book-publisher" name="publisher" type="text">
+            </div>
+            <div class="form-field">
+              <label for="book-isbn">ISBN</label>
+              <input id="book-isbn" name="isbn" type="text">
+            </div>
+            <div class="form-field">
+              <label for="book-category">分类</label>
+              <select id="book-category" name="categoryId">
+                <option value="">请选择分类</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="book-stock">库存</label>
+              <input id="book-stock" name="stock" type="number" min="0" value="0">
+            </div>
+            <div class="form-field full-width">
+              <label for="book-description">简介</label>
+              <textarea id="book-description" name="description"></textarea>
+            </div>
+          </div>
+
+          <div class="actions">
+            <button id="bookadd-submit-button" type="submit">保存</button>
+            <button id="bookadd-reset-button" type="button">重置</button>
+          </div>
+        </form>
+      </section>
+    </section>
+  </main>
+
+  <script src="./scripts/config.js"></script>
+  <script src="./scripts/app.js"></script>
+  <script src="./scripts/auth.js"></script>
+  <script src="./scripts/bookadd.js"></script>
+</body>
+</html>

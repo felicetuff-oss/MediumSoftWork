@@ -1,0 +1,5 @@
+1：命名太正式，像各种login-panel，直接login或者loginp才像学生写的
+2：aria-live="polite" novalidate像这种明显作业要这么高级的东西做什么，弄好要求的功能就行
+
+----
+我只看了index.html文件，你检查一下其它的html和js文件看看是不是有诸如此类的问题有的就修好

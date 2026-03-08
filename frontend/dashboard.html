@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>图书管理 - 首页</title>
+  <link rel="stylesheet" href="./styles/main.css">
+</head>
+<body>
+  <main class="wrap">
+    <section class="main">
+      <header class="head">
+        <div>
+          <h1>首页</h1>
+          <p class="sub">看一下统计和最近借阅</p>
+        </div>
+        <button id="logout-button" type="button">退出登录</button>
+      </header>
+
+      <nav class="nav">
+        <a href="./dashboard.html">首页</a>
+        <a href="./booklist.html">图书列表</a>
+        <a href="./bookadd.html">新增图书</a>
+        <a href="./bookedit.html">编辑图书</a>
+        <a href="./categorymanage.html">分类管理</a>
+      </nav>
+
+      <p id="dashboard-message" class="message"></p>
+
+      <section class="part">
+        <h2>系统概览</h2>
+        <div class="stats">
+          <article class="card">
+            <span class="stat-label">图书总数</span>
+            <strong id="stat-total-books" class="stat-value">--</strong>
+          </article>
+          <article class="card">
+            <span class="stat-label">在库数量</span>
+            <strong id="stat-in-stock" class="stat-value">--</strong>
+          </article>
+          <article class="card">
+            <span class="stat-label">借出数量</span>
+            <strong id="stat-borrowed" class="stat-value">--</strong>
+          </article>
+          <article class="card">
+            <span class="stat-label">读者数量</span>
+            <strong id="stat-readers" class="stat-value">--</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="part">
+        <h2>最近借阅记录</h2>
+        <div class="table-wrapper">
+          <table class="table">
+            <thead>
+              <tr>
+                <th>图书名称</th>
+                <th>读者</th>
+                <th>借阅日期</th>
+                <th>状态</th>
+              </tr>
+            </thead>
+            <tbody id="recent-records-body">
+              <tr>
+                <td colspan="4" class="empty-cell">正在加载...</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <script src="./scripts/config.js"></script>
+  <script src="./scripts/app.js"></script>
+  <script src="./scripts/auth.js"></script>
+  <script src="./scripts/dashboard.js"></script>
+</body>
+</html>

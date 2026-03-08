@@ -1,0 +1,226 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: #ffffff;
+  color: #000000;
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+.login,
+.box {
+  width: 100%;
+  max-width: 360px;
+  border: 1px solid #cccccc;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+h1 {
+  margin-top: 0;
+  margin-bottom: 16px;
+  font-size: 24px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-field.full-width {
+  grid-column: 1 / -1;
+}
+
+label {
+  font-size: 14px;
+}
+
+input,
+textarea,
+button {
+  font: inherit;
+  padding: 8px;
+  box-sizing: border-box;
+}
+
+textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+button {
+  cursor: pointer;
+}
+
+.message {
+  min-height: 20px;
+  margin: 0;
+  font-size: 14px;
+}
+
+.message.error {
+  color: #b00020;
+}
+
+.message.success {
+  color: #0a7a0a;
+}
+
+.wrap {
+  min-height: 100vh;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+.main {
+  max-width: 960px;
+  margin: 0 auto;
+  border: 1px solid #cccccc;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+.head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.sub {
+  margin: 0;
+  font-size: 14px;
+}
+
+.part + .part {
+  margin-top: 24px;
+}
+
+.nav {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.nav a {
+  color: inherit;
+}
+
+.part h2 {
+  margin: 0 0 12px;
+  font-size: 18px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.card {
+  border: 1px solid #cccccc;
+  padding: 12px;
+}
+
+.stat-label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.stat-value {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th,
+.table td {
+  border: 1px solid #cccccc;
+  padding: 8px;
+  text-align: left;
+  font-size: 14px;
+}
+
+.empty-cell {
+  text-align: center;
+}
+
+.toolbar {
+  display: flex;
+  gap: 12px;
+  align-items: end;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 160px;
+  flex: 1 1 160px;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+select {
+  font: inherit;
+  padding: 8px;
+  box-sizing: border-box;
+}
+
+.table-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.pagination {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-top: 16px;
+}
+
+.pagination-info {
+  font-size: 14px;
+}
+
+.danger-button {
+  color: #b00020;
+}
+
+.note {
+  margin: 0 0 12px;
+  font-size: 14px;
+}
+
+.table-gap {
+  margin-top: 20px;
+}

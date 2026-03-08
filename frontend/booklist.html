@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>图书管理 - 图书列表</title>
+  <link rel="stylesheet" href="./styles/main.css">
+</head>
+<body>
+  <main class="wrap">
+    <section class="main">
+      <header class="head">
+        <div>
+          <h1>图书列表</h1>
+          <p class="sub">这里查书，也能进编辑页</p>
+        </div>
+        <button id="logout-button" type="button">退出登录</button>
+      </header>
+
+      <nav class="nav">
+        <a href="./dashboard.html">首页</a>
+        <a href="./booklist.html">图书列表</a>
+        <a href="./bookadd.html">新增图书</a>
+        <a href="./bookedit.html">编辑图书</a>
+        <a href="./categorymanage.html">分类管理</a>
+      </nav>
+
+      <p id="books-message" class="message"></p>
+
+      <section class="part">
+        <h2>筛选条件</h2>
+        <form id="books-filter-form" class="toolbar">
+          <div class="field">
+            <label for="search-keyword">关键字</label>
+            <input id="search-keyword" name="keyword" type="text" placeholder="书名 / 作者 / ISBN">
+          </div>
+          <div class="field">
+            <label for="category-filter">分类</label>
+            <select id="category-filter" name="category">
+              <option value="">全部分类</option>
+            </select>
+          </div>
+          <div class="actions">
+            <button type="submit">查询</button>
+            <button id="reset-filter-button" type="button">重置</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="part">
+        <h2>图书数据</h2>
+        <div class="table-wrapper">
+          <table class="table">
+            <thead>
+              <tr>
+                <th>书名</th>
+                <th>作者</th>
+                <th>分类</th>
+                <th>ISBN</th>
+                <th>库存</th>
+                <th>状态</th>
+                <th>操作</th>
+              </tr>
+            </thead>
+            <tbody id="books-table-body">
+              <tr>
+                <td colspan="7" class="empty-cell">正在加载...</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="pagination">
+          <button id="prev-page-button" type="button">上一页</button>
+          <span id="pagination-info" class="pagination-info">第 1 页</span>
+          <button id="next-page-button" type="button">下一页</button>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <script src="./scripts/config.js"></script>
+  <script src="./scripts/app.js"></script>
+  <script src="./scripts/auth.js"></script>
+  <script src="./scripts/booklist.js"></script>
+</body>
+</html>

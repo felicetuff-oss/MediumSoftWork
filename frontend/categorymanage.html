@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>图书管理 - 分类管理</title>
+  <link rel="stylesheet" href="./styles/main.css">
+</head>
+<body>
+  <main class="wrap">
+    <section class="main">
+      <header class="head">
+        <div>
+          <h1>分类管理</h1>
+          <p class="sub">分类增删改都在这里</p>
+        </div>
+        <button id="logout-button" type="button">退出登录</button>
+      </header>
+
+      <nav class="nav">
+        <a href="./dashboard.html">首页</a>
+        <a href="./booklist.html">图书列表</a>
+        <a href="./bookadd.html">新增图书</a>
+        <a href="./bookedit.html">编辑图书</a>
+        <a href="./categorymanage.html">分类管理</a>
+        <a href="./readermanage.html">读者管理</a>
+        <a href="./borrowmanage.html">借阅管理</a>
+      </nav>
+
+      <p id="category-message" class="message"></p>
+
+      <section class="part">
+        <h2>新增分类</h2>
+        <form id="category-add-form" class="toolbar">
+          <div class="field">
+            <label for="new-category-name">分类名称</label>
+            <input id="new-category-name" name="name" type="text" placeholder="输入新分类名称" required>
+          </div>
+          <div class="actions">
+            <button type="submit">添加分类</button>
+          </div>
+        </form>
+      </section>
+
+      <section id="category-edit-section" class="part" hidden>
+        <h2>修改分类</h2>
+        <p class="note">先点下面的“修改”，再来这里保存。</p>
+        <form id="category-edit-form" class="toolbar">
+          <div class="field">
+            <label for="edit-category-id">分类 ID</label>
+            <input id="edit-category-id" name="id" type="text" readonly>
+          </div>
+          <div class="field">
+            <label for="edit-category-name">分类名称</label>
+            <input id="edit-category-name" name="name" type="text" required>
+          </div>
+          <div class="actions">
+            <button type="submit">保存修改</button>
+            <button id="cancel-category-edit-button" type="button">取消</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="part">
+        <h2>分类列表</h2>
+        <div class="table-wrapper">
+          <table class="table">
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>分类名称</th>
+                <th>操作</th>
+              </tr>
+            </thead>
+            <tbody id="category-table-body">
+              <tr>
+                <td colspan="3" class="empty-cell">正在加载...</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <script src="./scripts/config.js"></script>
+  <script src="./scripts/app.js"></script>
+  <script src="./scripts/auth.js"></script>
+  <script src="./scripts/categorymanage.js"></script>
+</body>
+</html>

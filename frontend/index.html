@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>登录</title>
+  <link rel="stylesheet" href="./styles/main.css">
+</head>
+<body>
+  <main class="page">
+    <section class="login">
+      <h1>登录</h1>
+      <form id="login-form">
+        <label for="username">账号</label>
+        <input id="username" name="username" type="text" autocomplete="username" required>
+
+        <label for="password">密码</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" required>
+
+        <button id="submit-button" type="submit">登录</button>
+        <p id="message" class="message"></p>
+      </form>
+    </section>
+  </main>
+
+  <script src="./scripts/config.js"></script>
+  <script src="./scripts/app.js"></script>
+  <script src="./scripts/login.js"></script>
+</body>
+</html>

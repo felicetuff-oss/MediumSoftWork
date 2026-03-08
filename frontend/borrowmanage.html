@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>图书管理 - 借阅管理</title>
+  <link rel="stylesheet" href="./styles/main.css">
+</head>
+<body>
+  <main class="wrap">
+    <section class="main">
+      <header class="head">
+        <div>
+          <h1>借阅管理</h1>
+          <p class="sub">借书、还书都在这里</p>
+        </div>
+        <button id="logout-button" type="button">退出登录</button>
+      </header>
+
+      <nav class="nav">
+        <a href="./dashboard.html">首页</a>
+        <a href="./booklist.html">图书列表</a>
+        <a href="./bookadd.html">新增图书</a>
+        <a href="./bookedit.html">编辑图书</a>
+        <a href="./categorymanage.html">分类管理</a>
+        <a href="./readermanage.html">读者管理</a>
+        <a href="./borrowmanage.html">借阅管理</a>
+      </nav>
+
+      <p id="borrow-message" class="message"></p>
+
+      <section class="part">
+        <h2>借书操作</h2>
+        <form id="borrow-add-form" class="toolbar">
+          <div class="field">
+            <label for="borrow-reader-id">读者 ID</label>
+            <input id="borrow-reader-id" name="readerId" type="text" placeholder="输入读者 ID" required>
+          </div>
+          <div class="field">
+            <label for="borrow-book-id">图书 ID</label>
+            <input id="borrow-book-id" name="bookId" type="text" placeholder="输入图书 ID" required>
+          </div>
+          <div class="actions">
+            <button type="submit">办理借书</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="part">
+        <h2>借阅记录查询</h2>
+        <form id="borrow-search-form" class="toolbar">
+          <div class="field">
+            <label for="search-status">状态筛选</label>
+            <select id="search-status" name="status">
+              <option value="">全部</option>
+              <option value="BORROWED">借阅中</option>
+              <option value="RETURNED">已归还</option>
+              <option value="OVERDUE">已逾期</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="search-reader-id">读者 ID</label>
+            <input id="search-reader-id" name="readerId" type="text" placeholder="可选，只查某个读者">
+          </div>
+          <div class="actions">
+            <button type="submit">查询</button>
+            <button id="reset-search-button" type="button">重置</button>
+          </div>
+        </form>
+
+        <div class="table-wrapper table-gap">
+          <table class="table">
+            <thead>
+              <tr>
+                <th>记录 ID</th>
+                <th>图书信息</th>
+                <th>读者信息</th>
+                <th>借阅时间</th>
+                <th>应还时间</th>
+                <th>状态</th>
+                <th>操作</th>
+              </tr>
+            </thead>
+            <tbody id="borrow-table-body">
+              <tr>
+                <td colspan="7" class="empty-cell">正在加载...</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <script src="./scripts/config.js"></script>
+  <script src="./scripts/app.js"></script>
+  <script src="./scripts/auth.js"></script>
+  <script src="./scripts/borrowmanage.js"></script>
+</body>
+</html>
